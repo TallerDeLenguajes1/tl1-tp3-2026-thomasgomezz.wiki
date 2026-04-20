@@ -24,28 +24,27 @@ se debe usar cada una?
 
 La memoria estática es más simple y rápida, pero limitada. La memoria dinámica es más flexible y potente, pero requiere cuidado en su manejo para evitar errores como fugas de memoria.
 
-Características de la memoria estática:
+## Características de la memoria estática:
 Tamaño fijo (no se puede cambiar en ejecución)
 Se asigna automáticamente al declarar variables
 Es más rápida de acceder
 Se libera automáticamente al finalizar el programa o bloque
 Puede desperdiciar memoria si se declara más de la necesaria
 
-Características de la memoria dinámica:
+## Características de la memoria dinámica:
 Tamaño variable (se define en tiempo de ejecución)
 Se gestiona manualmente con malloc y free
 Permite optimizar el uso de memoria
 Es más flexible que la memoria estática
 Puede generar errores si no se libera correctamente
--¿Cuándo usar cada una?
-
-Memoria estática:
+## ¿Cuándo usar cada una?
+# Memoria estática:
 
 Cuando se conoce el tamaño de los datos de antemano
 En variables simples o arreglos pequeños
 Cuando no se necesita flexibilidad
 
-Memoria dinámica:
+# Memoria dinámica:
 
 Cuando el tamaño depende del usuario
 En estructuras como listas, árboles o arreglos variables
